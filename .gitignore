@@ -1,0 +1,5 @@
+Backend_Java/target/
+*.class
+*.log
+.vscode/
+.idea/
